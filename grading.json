@@ -1,0 +1,59 @@
+{
+  "problem": "P34",
+  "title": "Event Registration",
+  "mainClass": "com.technova.app.Tester",
+  "packages": [
+    "com.technova.contract",
+    "com.technova.model",
+    "com.technova.exception",
+    "com.technova.app"
+  ],
+  "total": 120,
+  "groups": [
+    {
+      "test": "T1_StructureTest",
+      "name": "Structure",
+      "marks": 22
+    },
+    {
+      "test": "T2_ConstantsTest",
+      "name": "Constants",
+      "marks": 6
+    },
+    {
+      "test": "T3_ConstructorGetterTest",
+      "name": "Constructors & Getters",
+      "marks": 10
+    },
+    {
+      "test": "T4_IdGenerationTest",
+      "name": "ID Generation",
+      "marks": 6
+    },
+    {
+      "test": "T5_ValidationExceptionTest",
+      "name": "Validation & Exceptions",
+      "marks": 22
+    },
+    {
+      "test": "T6_CalculationTest",
+      "name": "Calculation",
+      "marks": 22
+    },
+    {
+      "test": "T7_PolymorphismTest",
+      "name": "Polymorphism",
+      "marks": 10
+    },
+    {
+      "test": "T8_OutputTest",
+      "name": "Output",
+      "marks": 10
+    },
+    {
+      "test": "T9_DocumentationTest",
+      "name": "Documentation",
+      "marks": 12
+    }
+  ]
+}
